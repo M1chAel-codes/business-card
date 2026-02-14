@@ -1,0 +1,31 @@
+body{
+  background-color: rosybrown;
+  font-family: 'Franklin Gothic Medium';
+}
+
+.business-card{
+  background-color: beige;
+  width: 420px;
+  padding: 20px;
+  margin-top: 50px;
+  text-align: center;
+  font-size: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.profile-image{
+  max-width: 100%;
+}
+
+p{
+  margin: 5px 0;
+}
+a{
+  text-decoration: none;
+  color: rgb(56, 28, 180);
+}
+
+a:visited {
+  color: #128C7E; 
+}
